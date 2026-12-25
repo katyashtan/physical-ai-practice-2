@@ -1,0 +1,10 @@
+*.pt
+*.pth
+*.ckpt
+*.mp4
+logs/
+runs/
+events.out.tfevents.*
+.ipynb_checkpoints/
+__pycache__/
+.env

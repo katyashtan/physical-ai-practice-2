@@ -1,0 +1,8 @@
+# Среда Colab с готовыми PyTorch и JAX для GPU
+playground==0.2.0
+mujoco==4.0.1
+mujoco-mjx==4.0.1
+mujoco-warp==4.0.1
+rsl-rl-lib
+tensorboard
+pandas

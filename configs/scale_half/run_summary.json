@@ -1,0 +1,30 @@
+{
+  "elapsed_seconds": 2465.5074751377106,
+  "args": {
+    "exp_name": "scale_half",
+    "num_envs": 2048,
+    "max_iters": 1001,
+    "device": "cuda:0",
+    "resume": null,
+    "save_interval": 50,
+    "seed": 1
+  },
+  "env_config": {
+    "action_repeat": 1,
+    "action_scale": 0.04,
+    "ctrl_dt": 0.02,
+    "episode_length": 150,
+    "impl": "jax",
+    "nconmax": 49152,
+    "njmax": 128,
+    "reward_config": {
+      "scales": {
+        "box_target": 8,
+        "gripper_box": 4,
+        "no_floor_collision": 0.25,
+        "robot_target_qpos": 0.3
+      }
+    },
+    "sim_dt": 0.005
+  }
+}
